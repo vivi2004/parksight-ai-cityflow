@@ -104,7 +104,7 @@ function Hero() {
           <div className="grid grid-cols-3 gap-4 border-t border-white/10 pt-6">
             <Stat label="Cities Live" value="12" />
             <Stat label="Daily Insights" value="2.4k" />
-            <Stat label="Model Accuracy" value="93.6%" />
+            <Stat label="Model Accuracy" value="97.33%" />
           </div>
         </div>
 
