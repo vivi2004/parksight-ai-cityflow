@@ -1,0 +1,25 @@
+{
+  "generated_at": "2026-06-19T04:36:04.292936+00:00",
+  "dataset_name": "data.csv",
+  "rows": 298450,
+  "clustering_method": "HDBSCAN",
+  "clusters_found": 956,
+  "noise_pct": 22.238666666666667,
+  "forecast_metrics": {
+    "model": "XGBoost",
+    "MAE": 0.979198694229126,
+    "RMSE": 3.629812663264862,
+    "R2": 0.9729019999504089,
+    "cv_MAE_5fold": 1.2995073556900025
+  },
+  "congestion_weights": {
+    "PARKING IN A MAIN ROAD": 3.0,
+    "DOUBLE PARKING": 2.5,
+    "PARKING ON FOOTPATH": 2.5,
+    "PARKING ON BUS STOP": 2.2,
+    "PARKING NEAR SCHOOL": 2.0,
+    "PARKING NEAR ROAD CROSSING": 1.8,
+    "WRONG PARKING": 1.0,
+    "NO PARKING": 1.0
+  }
+}
